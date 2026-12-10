@@ -1,0 +1,252 @@
+{
+  "input_size": 28,
+  "ink": "high",
+  "normalize": "divide_by_255",
+  "input_name": "input",
+  "outputs": [
+    "logits",
+    "conv1"
+  ],
+  "classes": [
+    {
+      "index": 0,
+      "slug": "airplane",
+      "en": "airplane",
+      "ko": "비행기"
+    },
+    {
+      "index": 1,
+      "slug": "apple",
+      "en": "apple",
+      "ko": "사과"
+    },
+    {
+      "index": 2,
+      "slug": "banana",
+      "en": "banana",
+      "ko": "바나나"
+    },
+    {
+      "index": 3,
+      "slug": "bicycle",
+      "en": "bicycle",
+      "ko": "자전거"
+    },
+    {
+      "index": 4,
+      "slug": "bird",
+      "en": "bird",
+      "ko": "새"
+    },
+    {
+      "index": 5,
+      "slug": "book",
+      "en": "book",
+      "ko": "책"
+    },
+    {
+      "index": 6,
+      "slug": "butterfly",
+      "en": "butterfly",
+      "ko": "나비"
+    },
+    {
+      "index": 7,
+      "slug": "cake",
+      "en": "cake",
+      "ko": "케이크"
+    },
+    {
+      "index": 8,
+      "slug": "car",
+      "en": "car",
+      "ko": "자동차"
+    },
+    {
+      "index": 9,
+      "slug": "cat",
+      "en": "cat",
+      "ko": "고양이"
+    },
+    {
+      "index": 10,
+      "slug": "clock",
+      "en": "clock",
+      "ko": "시계"
+    },
+    {
+      "index": 11,
+      "slug": "cloud",
+      "en": "cloud",
+      "ko": "구름"
+    },
+    {
+      "index": 12,
+      "slug": "crown",
+      "en": "crown",
+      "ko": "왕관"
+    },
+    {
+      "index": 13,
+      "slug": "cup",
+      "en": "cup",
+      "ko": "컵"
+    },
+    {
+      "index": 14,
+      "slug": "dog",
+      "en": "dog",
+      "ko": "개"
+    },
+    {
+      "index": 15,
+      "slug": "donut",
+      "en": "donut",
+      "ko": "도넛"
+    },
+    {
+      "index": 16,
+      "slug": "elephant",
+      "en": "elephant",
+      "ko": "코끼리"
+    },
+    {
+      "index": 17,
+      "slug": "fish",
+      "en": "fish",
+      "ko": "물고기"
+    },
+    {
+      "index": 18,
+      "slug": "flower",
+      "en": "flower",
+      "ko": "꽃"
+    },
+    {
+      "index": 19,
+      "slug": "guitar",
+      "en": "guitar",
+      "ko": "기타"
+    },
+    {
+      "index": 20,
+      "slug": "house",
+      "en": "house",
+      "ko": "집"
+    },
+    {
+      "index": 21,
+      "slug": "ice-cream",
+      "en": "ice cream",
+      "ko": "아이스크림"
+    },
+    {
+      "index": 22,
+      "slug": "key",
+      "en": "key",
+      "ko": "열쇠"
+    },
+    {
+      "index": 23,
+      "slug": "ladder",
+      "en": "ladder",
+      "ko": "사다리"
+    },
+    {
+      "index": 24,
+      "slug": "lightning",
+      "en": "lightning",
+      "ko": "번개"
+    },
+    {
+      "index": 25,
+      "slug": "moon",
+      "en": "moon",
+      "ko": "달"
+    },
+    {
+      "index": 26,
+      "slug": "mountain",
+      "en": "mountain",
+      "ko": "산"
+    },
+    {
+      "index": 27,
+      "slug": "mushroom",
+      "en": "mushroom",
+      "ko": "버섯"
+    },
+    {
+      "index": 28,
+      "slug": "penguin",
+      "en": "penguin",
+      "ko": "펭귄"
+    },
+    {
+      "index": 29,
+      "slug": "pizza",
+      "en": "pizza",
+      "ko": "피자"
+    },
+    {
+      "index": 30,
+      "slug": "rainbow",
+      "en": "rainbow",
+      "ko": "무지개"
+    },
+    {
+      "index": 31,
+      "slug": "scissors",
+      "en": "scissors",
+      "ko": "가위"
+    },
+    {
+      "index": 32,
+      "slug": "smiley-face",
+      "en": "smiley face",
+      "ko": "웃는 얼굴"
+    },
+    {
+      "index": 33,
+      "slug": "snake",
+      "en": "snake",
+      "ko": "뱀"
+    },
+    {
+      "index": 34,
+      "slug": "snowman",
+      "en": "snowman",
+      "ko": "눈사람"
+    },
+    {
+      "index": 35,
+      "slug": "star",
+      "en": "star",
+      "ko": "별"
+    },
+    {
+      "index": 36,
+      "slug": "strawberry",
+      "en": "strawberry",
+      "ko": "딸기"
+    },
+    {
+      "index": 37,
+      "slug": "sun",
+      "en": "sun",
+      "ko": "태양"
+    },
+    {
+      "index": 38,
+      "slug": "tree",
+      "en": "tree",
+      "ko": "나무"
+    },
+    {
+      "index": 39,
+      "slug": "umbrella",
+      "en": "umbrella",
+      "ko": "우산"
+    }
+  ]
+}

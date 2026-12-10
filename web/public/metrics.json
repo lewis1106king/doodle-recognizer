@@ -1,0 +1,469 @@
+{
+  "model": "DoodleCNN",
+  "parameters": 83032,
+  "epochs": 8,
+  "best_epoch": 8,
+  "seed": 42,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.05,
+  "augmentation": "scale 0.88-1.12, shift ±3px, gaussian noise 0.015",
+  "num_classes": 40,
+  "input": [
+    1,
+    28,
+    28
+  ],
+  "train_images": 80000,
+  "val_images": 16000,
+  "test_images": 16000,
+  "train_accuracy": 0.868175,
+  "val_accuracy": 0.860375,
+  "test_accuracy": 0.8593125,
+  "top5_accuracy": 0.9629375,
+  "per_class": [
+    {
+      "index": 0,
+      "slug": "airplane",
+      "en": "airplane",
+      "ko": "비행기",
+      "recall": 0.85,
+      "support": 400
+    },
+    {
+      "index": 1,
+      "slug": "apple",
+      "en": "apple",
+      "ko": "사과",
+      "recall": 0.935,
+      "support": 400
+    },
+    {
+      "index": 2,
+      "slug": "banana",
+      "en": "banana",
+      "ko": "바나나",
+      "recall": 0.835,
+      "support": 400
+    },
+    {
+      "index": 3,
+      "slug": "bicycle",
+      "en": "bicycle",
+      "ko": "자전거",
+      "recall": 0.9575,
+      "support": 400
+    },
+    {
+      "index": 4,
+      "slug": "bird",
+      "en": "bird",
+      "ko": "새",
+      "recall": 0.6625,
+      "support": 400
+    },
+    {
+      "index": 5,
+      "slug": "book",
+      "en": "book",
+      "ko": "책",
+      "recall": 0.9,
+      "support": 400
+    },
+    {
+      "index": 6,
+      "slug": "butterfly",
+      "en": "butterfly",
+      "ko": "나비",
+      "recall": 0.9575,
+      "support": 400
+    },
+    {
+      "index": 7,
+      "slug": "cake",
+      "en": "cake",
+      "ko": "케이크",
+      "recall": 0.88,
+      "support": 400
+    },
+    {
+      "index": 8,
+      "slug": "car",
+      "en": "car",
+      "ko": "자동차",
+      "recall": 0.9075,
+      "support": 400
+    },
+    {
+      "index": 9,
+      "slug": "cat",
+      "en": "cat",
+      "ko": "고양이",
+      "recall": 0.765,
+      "support": 400
+    },
+    {
+      "index": 10,
+      "slug": "clock",
+      "en": "clock",
+      "ko": "시계",
+      "recall": 0.91,
+      "support": 400
+    },
+    {
+      "index": 11,
+      "slug": "cloud",
+      "en": "cloud",
+      "ko": "구름",
+      "recall": 0.8825,
+      "support": 400
+    },
+    {
+      "index": 12,
+      "slug": "crown",
+      "en": "crown",
+      "ko": "왕관",
+      "recall": 0.9425,
+      "support": 400
+    },
+    {
+      "index": 13,
+      "slug": "cup",
+      "en": "cup",
+      "ko": "컵",
+      "recall": 0.865,
+      "support": 400
+    },
+    {
+      "index": 14,
+      "slug": "dog",
+      "en": "dog",
+      "ko": "개",
+      "recall": 0.49,
+      "support": 400
+    },
+    {
+      "index": 15,
+      "slug": "donut",
+      "en": "donut",
+      "ko": "도넛",
+      "recall": 0.9125,
+      "support": 400
+    },
+    {
+      "index": 16,
+      "slug": "elephant",
+      "en": "elephant",
+      "ko": "코끼리",
+      "recall": 0.765,
+      "support": 400
+    },
+    {
+      "index": 17,
+      "slug": "fish",
+      "en": "fish",
+      "ko": "물고기",
+      "recall": 0.8425,
+      "support": 400
+    },
+    {
+      "index": 18,
+      "slug": "flower",
+      "en": "flower",
+      "ko": "꽃",
+      "recall": 0.8725,
+      "support": 400
+    },
+    {
+      "index": 19,
+      "slug": "guitar",
+      "en": "guitar",
+      "ko": "기타",
+      "recall": 0.91,
+      "support": 400
+    },
+    {
+      "index": 20,
+      "slug": "house",
+      "en": "house",
+      "ko": "집",
+      "recall": 0.9375,
+      "support": 400
+    },
+    {
+      "index": 21,
+      "slug": "ice-cream",
+      "en": "ice cream",
+      "ko": "아이스크림",
+      "recall": 0.9275,
+      "support": 400
+    },
+    {
+      "index": 22,
+      "slug": "key",
+      "en": "key",
+      "ko": "열쇠",
+      "recall": 0.715,
+      "support": 400
+    },
+    {
+      "index": 23,
+      "slug": "ladder",
+      "en": "ladder",
+      "ko": "사다리",
+      "recall": 0.935,
+      "support": 400
+    },
+    {
+      "index": 24,
+      "slug": "lightning",
+      "en": "lightning",
+      "ko": "번개",
+      "recall": 0.8275,
+      "support": 400
+    },
+    {
+      "index": 25,
+      "slug": "moon",
+      "en": "moon",
+      "ko": "달",
+      "recall": 0.675,
+      "support": 400
+    },
+    {
+      "index": 26,
+      "slug": "mountain",
+      "en": "mountain",
+      "ko": "산",
+      "recall": 0.9225,
+      "support": 400
+    },
+    {
+      "index": 27,
+      "slug": "mushroom",
+      "en": "mushroom",
+      "ko": "버섯",
+      "recall": 0.825,
+      "support": 400
+    },
+    {
+      "index": 28,
+      "slug": "penguin",
+      "en": "penguin",
+      "ko": "펭귄",
+      "recall": 0.91,
+      "support": 400
+    },
+    {
+      "index": 29,
+      "slug": "pizza",
+      "en": "pizza",
+      "ko": "피자",
+      "recall": 0.8725,
+      "support": 400
+    },
+    {
+      "index": 30,
+      "slug": "rainbow",
+      "en": "rainbow",
+      "ko": "무지개",
+      "recall": 0.9625,
+      "support": 400
+    },
+    {
+      "index": 31,
+      "slug": "scissors",
+      "en": "scissors",
+      "ko": "가위",
+      "recall": 0.8125,
+      "support": 400
+    },
+    {
+      "index": 32,
+      "slug": "smiley-face",
+      "en": "smiley face",
+      "ko": "웃는 얼굴",
+      "recall": 0.86,
+      "support": 400
+    },
+    {
+      "index": 33,
+      "slug": "snake",
+      "en": "snake",
+      "ko": "뱀",
+      "recall": 0.7975,
+      "support": 400
+    },
+    {
+      "index": 34,
+      "slug": "snowman",
+      "en": "snowman",
+      "ko": "눈사람",
+      "recall": 0.91,
+      "support": 400
+    },
+    {
+      "index": 35,
+      "slug": "star",
+      "en": "star",
+      "ko": "별",
+      "recall": 0.8775,
+      "support": 400
+    },
+    {
+      "index": 36,
+      "slug": "strawberry",
+      "en": "strawberry",
+      "ko": "딸기",
+      "recall": 0.8625,
+      "support": 400
+    },
+    {
+      "index": 37,
+      "slug": "sun",
+      "en": "sun",
+      "ko": "태양",
+      "recall": 0.925,
+      "support": 400
+    },
+    {
+      "index": 38,
+      "slug": "tree",
+      "en": "tree",
+      "ko": "나무",
+      "recall": 0.91,
+      "support": 400
+    },
+    {
+      "index": 39,
+      "slug": "umbrella",
+      "en": "umbrella",
+      "ko": "우산",
+      "recall": 0.865,
+      "support": 400
+    }
+  ],
+  "top_confusions": [
+    {
+      "count": 86,
+      "true_ko": "개",
+      "pred_ko": "코끼리",
+      "true_en": "dog",
+      "pred_en": "elephant"
+    },
+    {
+      "count": 45,
+      "true_ko": "열쇠",
+      "pred_ko": "기타",
+      "true_en": "key",
+      "pred_en": "guitar"
+    },
+    {
+      "count": 39,
+      "true_ko": "달",
+      "pred_ko": "바나나",
+      "true_en": "moon",
+      "pred_en": "banana"
+    },
+    {
+      "count": 34,
+      "true_ko": "바나나",
+      "pred_ko": "달",
+      "true_en": "banana",
+      "pred_en": "moon"
+    },
+    {
+      "count": 28,
+      "true_ko": "개",
+      "pred_ko": "고양이",
+      "true_en": "dog",
+      "pred_en": "cat"
+    },
+    {
+      "count": 28,
+      "true_ko": "고양이",
+      "pred_ko": "개",
+      "true_en": "cat",
+      "pred_en": "dog"
+    },
+    {
+      "count": 27,
+      "true_ko": "코끼리",
+      "pred_ko": "개",
+      "true_en": "elephant",
+      "pred_en": "dog"
+    },
+    {
+      "count": 20,
+      "true_ko": "가위",
+      "pred_ko": "기타",
+      "true_en": "scissors",
+      "pred_en": "guitar"
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.044405358695984,
+      "val_accuracy": 0.725,
+      "lr": 0.000962320368593087
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.263584788131714,
+      "val_accuracy": 0.791625,
+      "lr": 0.000855017856687341
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.1303811800003052,
+      "val_accuracy": 0.8251875,
+      "lr": 0.0006944282990207195
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0635869815826415,
+      "val_accuracy": 0.83975,
+      "lr": 0.000505
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.025007551574707,
+      "val_accuracy": 0.8504375,
+      "lr": 0.0003155717009792806
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9946610705375671,
+      "val_accuracy": 0.85175,
+      "lr": 0.00015498214331265898
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9791007774353028,
+      "val_accuracy": 0.8573125,
+      "lr": 4.7679631406913064e-05
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9699235029220581,
+      "val_accuracy": 0.860375,
+      "lr": 1e-05
+    }
+  ],
+  "dataset": "Google Quick, Draw! numpy bitmaps",
+  "license": "CC BY 4.0",
+  "sampling": "stratified windows across each category file, 2000 train / 400 val / 400 test per class",
+  "ink": "high values are strokes, background is 0, input is divided by 255",
+  "quantization": "dynamic-int8",
+  "onnx_bytes": 91320,
+  "onnx_opset": 17,
+  "int8_agreement": 0.99609375,
+  "int8_conv1_correlation": 0.9999351485381446,
+  "input_name": "input",
+  "outputs": [
+    "logits",
+    "conv1"
+  ]
+}
